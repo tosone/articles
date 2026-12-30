@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "2026 年度 CVE Top 50：运行时、基础库与框架依赖",
+    "path": "articles/2026/12/30/cve-top50.md",
+    "cover": "articles/2026/12/30/image.svg",
+    "summary": "盘点 2026 年 50 项高影响 CVE，覆盖语言运行时、glibc/musl 等基础库、Next.js/React 等框架依赖与浏览器组件，按在野利用、影响面和分数排序，并标注发布时间与影响要点。",
+    "tags": [
+      "CVE",
+      "Runtime",
+      "Supply Chain",
+      "Open Source",
+      "Security",
+      "PHP",
+      "JavaScript",
+      "glibc"
+    ]
+  },
+  {
     "date": "2026-10-22",
     "title": "PHP 2026-109618/109619 高分漏洞解析：OOM 如何变成 RCE",
     "path": "articles/2026/10/22/php2shell.md",
